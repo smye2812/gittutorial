@@ -495,6 +495,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Shervin Badanara](https://github.com/shervinbdndev)
 - [Mohammad-a-tab](https://github.com/Mohammad-a-tab)
 - [Mokhtar feyzi](https://github.com/mokhtarfaize)
+- [Somayye Ghobeishavi](https://github.com/smye2812) ممنون که انقدر خوبین استاد❤️
 - [Mahdi Mashayekhi :heartbeat::whale:](https://github.com/MahdiMashayekhi-AI)
 - [Akbar Asghari🤞](https://github.com/akbarasghari)
 - [Mohamad Mohamadi 😁](https://github.com/mohamadmohamadi79)
